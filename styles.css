@@ -185,7 +185,6 @@ h1 {
   flex-wrap: wrap;
   flex-direction: column;
   align-content: center;
-  margin-top: 2rem;
 }
 
 .gallery-item {
@@ -195,5 +194,11 @@ h1 {
 
   img {
     width: 100%;
+  }
+}
+
+@media (max-width: 1024px) {
+  .gallery-item {
+    max-width: 100%;
   }
 }
