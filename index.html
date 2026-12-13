@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hello</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="header-names">
+      <span>Jule</span> <span>&</span><span>David</span>
+    </div>
+
+    <div class="wrapper">
+      <div class="hero">
+        <img
+          class="hero-illustration"
+          src="Images/Wedding-Illustration-01.svg"
+          alt=""
+        />
+        <h1 id="greeting" class="hello">Vielen Dank!</h1>
+      </div>
+      <img
+        class="logo"
+        src="Images/Hochzeit-Logo.svg"
+        alt="Logo"
+        width="48"
+        height="64"
+      />
+    </div>
+
+    <div class="text-wrapper">
+      <div class="thanks-text"></div>
+
+      <!-- Nur für Gäste, die dabei waren (isAnwesend = true) -->
+      <div class="photo-text" id="photo-text" hidden>
+        Um noch mal in Erinnerung zu schwelgen, haben wir hier alle Fotos
+        zusammengetragen:
+      </div>
+    </div>
+
+    <!-- Nur für Gäste, die dabei waren (isAnwesend = true) -->
+    <div class="photo-links-wrapper" id="photo-links" hidden>
+      <a class="photo-wrapper" href="https://apps.scrappbook.de/H13Whl9Sfx">
+        <p>Fotos von Jan</p>
+        <p>unserem Fotografen</p>
+      </a>
+      <a href="https://my.hidrive.com/share/z-l7-59wn0" class="photo-wrapper"
+        ><p>Alle weiteren Fotos</p>
+        <p>Passwort: 250726</p></a
+      >
+    </div>
+
+    <!-- Nur für Gäste, die NICHT dabei waren (isAnwesend = false) -->
+    <div class="image-gallery" id="image-gallery" hidden>
+      <!-- TODO: Bilder bzw. Links nachtragen -->
+      <div class="gallery-item">
+        <img src="Images/Hochzeit-Herrbidos-1.jpeg" alt="" />
+      </div>
+      <div class="gallery-item">
+        <img src="Images/Hochzeit-Herrbidos-2.jpeg" alt="" />
+      </div>
+      <div class="gallery-item">
+        <img src="Images/Hochzeit-Herrbidos-3.jpeg" alt="" />
+      </div>
+      <div class="gallery-item">
+        <img src="Images/Hochzeit-Herrbidos-4.jpeg" alt="" />
+      </div>
+    </div>
+
+    <p class="bye">Jule & David</p>
+
+    <script type="module" src="main.ts"></script>
+  </body>
+</html>
