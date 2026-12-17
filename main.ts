@@ -31,9 +31,10 @@ if (thanksText) {
   greetingSpan.textContent = greeting;
   const andrede = isGroup ? "ihr" : "du";
   const haben = isGroup ? "habt" : "hast";
+  const wart = isGroup ? "wart" : "warst";
 
   const message = isAnwesend
-    ? `\nvielen Dank für euren Besuch und dafür, dass ${andrede} unseren Tag so einzigartig und bezaubernd gemacht ${haben} ♡ \nWir hätten es uns nicht schöner vorstellen können!`
+    ? `\nvielen Dank, dass ${andrede} da ${wart} und unseren Tag so einzigartig und bezaubernd gemacht ${haben} ♡ \nWir hätten es uns nicht schöner vorstellen können!`
     : `\nvielen Dank, dass ${andrede} an uns gedacht ${haben}. \nWir haben uns sehr gefreut!`;
 
   thanksText.replaceChildren(greetingSpan, document.createTextNode(message));
